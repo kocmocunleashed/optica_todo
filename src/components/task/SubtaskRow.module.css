@@ -1,0 +1,12 @@
+.row {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  align-items: center;
+  border-bottom: 1px dashed var(--ink-border-faint);
+  padding: 6px 0;
+}
+
+.text {
+  color: var(--ink-gold-soft);
+  font-size: var(--text-base);
+}

@@ -1,0 +1,16 @@
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 0 10px 58px;
+}
+
+.item {
+  min-height: 36px;
+  border: 1px dashed var(--ink-border-light);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--ink-gold-mid);
+  cursor: pointer;
+  padding: 4px 12px;
+}

@@ -1,0 +1,25 @@
+.stars {
+  display: inline-flex;
+  min-width: 88px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 3px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.star {
+  fill: transparent;
+  stroke: var(--ink-gold-dim);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+
+.filled {
+  fill: var(--ink-gold-glow);
+  stroke: var(--ink-gold-glow);
+  animation: soft-pulse 200ms ease;
+}

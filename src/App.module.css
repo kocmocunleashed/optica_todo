@@ -1,0 +1,11 @@
+.app {
+  min-height: 100vh;
+  background: var(--ink-void);
+  color: var(--ink-gold-soft);
+  font-family: var(--font-hand);
+}
+
+.main {
+  min-height: 100vh;
+  padding-bottom: calc(92px + env(safe-area-inset-bottom));
+}

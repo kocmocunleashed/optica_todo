@@ -1,0 +1,7 @@
+@import './styles/tokens.css';
+@import './styles/reset.css';
+@import './styles/animations.css';
+
+#root {
+  min-height: 100vh;
+}

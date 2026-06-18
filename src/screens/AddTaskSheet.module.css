@@ -1,0 +1,95 @@
+.form {
+  display: grid;
+  gap: 14px;
+}
+
+.input,
+.notes {
+  width: 100%;
+  border: 1px dashed var(--ink-border-light);
+  border-radius: var(--radius-lg);
+  background: var(--ink-base);
+  color: var(--ink-gold-soft);
+  outline: 0;
+  padding: 12px 14px;
+}
+
+.input {
+  font-size: var(--text-xl);
+}
+
+.notes {
+  min-height: 84px;
+  resize: vertical;
+  font-size: var(--text-base);
+}
+
+.input::placeholder,
+.notes::placeholder {
+  color: var(--ink-gold-warm);
+}
+
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  overflow: hidden;
+}
+
+.label {
+  width: 100%;
+  color: var(--ink-gold-mid);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.inlineField {
+  display: flex;
+  width: 100%;
+  gap: 8px;
+}
+
+.dateField,
+.tagField {
+  min-width: 0;
+  flex: 1;
+  min-height: 44px;
+  border: 1px dashed var(--ink-border-light);
+  border-radius: var(--radius-pill);
+  background: var(--ink-base);
+  color: var(--ink-gold-soft);
+  outline: 0;
+  padding: 8px 14px;
+}
+
+.chips {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  min-height: 30px;
+  align-items: center;
+  border: 1px dashed var(--ink-border-light);
+  border-radius: var(--radius-pill);
+  color: var(--ink-gold-mid);
+  font-family: var(--font-serif);
+  font-size: var(--text-xs);
+  padding: 2px 10px;
+}
+
+.starsWrap {
+  display: inline-flex;
+  min-width: 0;
+  overflow: hidden;
+}

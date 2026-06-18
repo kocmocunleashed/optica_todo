@@ -1,0 +1,15 @@
+.splash {
+  position: absolute;
+  left: 18px;
+  top: 18px;
+  pointer-events: none;
+}
+
+.dot {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border: 1px dashed var(--ink-gold-glow);
+  border-radius: 50%;
+  animation: ink-splash 500ms ease-out forwards;
+}

@@ -1,0 +1,63 @@
+.wrap {
+  position: relative;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
+  gap: 4px 10px;
+  align-items: start;
+  min-height: 64px;
+  border-bottom: 1px dashed var(--ink-border-faint);
+  background: transparent;
+  padding: var(--task-py) 0;
+  touch-action: pan-y;
+}
+
+.row:hover,
+.menuOpen {
+  background: var(--ink-hover);
+}
+
+.main {
+  min-width: 0;
+  padding-top: 8px;
+}
+
+.textButton {
+  max-width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--ink-gold-soft);
+  cursor: pointer;
+  font-size: var(--text-base);
+  line-height: 1.15;
+  padding: 0;
+  text-align: left;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.tag,
+.subtasks {
+  display: inline-flex;
+  min-height: 26px;
+  align-items: center;
+  border: 1px dashed var(--ink-border-light);
+  border-radius: var(--radius-pill);
+  color: var(--ink-gold-mid);
+  font-family: var(--font-serif);
+  font-size: var(--text-xs);
+  padding: 1px 9px;
+}
+
+.handle {
+  color: var(--ink-gold-dim);
+  cursor: grab;
+  padding-top: 10px;
+}

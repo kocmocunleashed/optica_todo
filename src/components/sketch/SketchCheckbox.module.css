@@ -1,0 +1,35 @@
+.button {
+  position: relative;
+  display: inline-grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.svg {
+  overflow: visible;
+}
+
+.box {
+  fill: transparent;
+  stroke: var(--ink-border-mid);
+  stroke-width: 1.7;
+  stroke-dasharray: 4 3;
+}
+
+.priority {
+  stroke: var(--ink-urgent);
+}
+
+.check {
+  fill: transparent;
+  stroke: var(--ink-done-check);
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke-dashoffset 250ms ease-out, opacity 150ms ease-out;
+}

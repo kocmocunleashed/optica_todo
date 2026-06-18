@@ -1,0 +1,125 @@
+.screen {
+  min-height: 100vh;
+  padding: calc(env(safe-area-inset-top) + 16px) 20px 104px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.title {
+  margin: 0 0 12px;
+  color: var(--ink-gold-bright);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 400;
+}
+
+.iconButton {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  color: var(--ink-gold-bright);
+  cursor: pointer;
+}
+
+.panel {
+  border: 1px dashed var(--ink-border-mid);
+  border-radius: var(--radius-lg);
+  background: var(--ink-base);
+  padding: 14px;
+}
+
+.field,
+.area,
+.select {
+  width: 100%;
+  min-height: 44px;
+  border: 1px dashed var(--ink-border-light);
+  border-radius: var(--radius-md);
+  background: var(--ink-deep);
+  color: var(--ink-gold-soft);
+  outline: 0;
+  padding: 10px 12px;
+}
+
+.area {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.muted {
+  color: var(--ink-gold-mid);
+  font-family: var(--font-serif);
+  font-size: var(--text-sm);
+}
+
+.stack {
+  display: grid;
+  gap: 14px;
+}
+
+.row {
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px dashed var(--ink-border-faint);
+}
+
+.grid7 {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.day {
+  position: relative;
+  min-height: 58px;
+  border: 1px dashed var(--ink-border-light);
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--ink-gold-soft);
+  cursor: pointer;
+}
+
+.selectedDay {
+  border-color: var(--ink-gold-bright);
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  margin-top: 4px;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border: 1px dashed var(--ink-gold-bright);
+  border-radius: 50%;
+}
+
+.doneDot {
+  border-color: var(--ink-done);
+}
+
+.bigNumber {
+  color: var(--ink-gold-bright);
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 1;
+}
+
+.bars {
+  width: 100%;
+  height: 120px;
+}
